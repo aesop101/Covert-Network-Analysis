@@ -4,12 +4,12 @@ network. NDRANGHETA MAFIA 2 Network is taken for this
 purpose. This is a bipartite network between the individuals
 belonging to the mafia and meetings, and there is an edge between
 a mafia individual and a meeting if that individual has attended the
-meeting.
+meeting. \
 A new graph is constructed from this graph where the nodes are
 the mafia individuals, an edge occurs between two nodes if those
 two individuals have attended a meeting together, and the edge weight is the total number of meetings those two individuals have attended together. This network provides the information regarding interactions
 between the mafia individuals and the frequency of these
-interactions.
+interactions. \
 The individuals of the network have human capital score,
 which is the local influence of the node in the network which
 can be calculated from local node centric metrics and social
